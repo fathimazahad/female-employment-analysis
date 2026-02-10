@@ -1,0 +1,107 @@
+Female Employment Recovery in Germany (2009–2024)
+Project Overview
+
+This project analyzes long-term trends in female employment rates in Germany, focusing on women aged 25–54. The main objective is to understand how employment was affected by the COVID-19 shock and how long it took to recover to pre-pandemic levels.
+
+The analysis uses official OECD labour market data and applies time-series techniques to quantify employment declines and recovery patterns.
+
+Data Source
+
+Source: OECD Employment Statistics
+
+Population: Women aged 25–54
+
+Geography: Germany
+
+Time period: 2009–2024
+
+Metric: Employment rate (%)
+
+Methodology
+1. Data Preparation
+
+Filtered data to include only:
+
+Female population
+
+Age group 25–54
+
+Annual employment rates
+
+Converted year values to numeric format
+
+Sorted data chronologically
+
+2. Measuring Year-over-Year Changes
+
+To quantify employment shocks and recoveries, year-over-year changes were calculated:
+
+df["yoy_change"] = df["employment_rate"].diff()
+
+
+This measures absolute percentage-point changes, allowing direct comparison across years.
+
+3. Identifying the Largest Employment Decline
+
+The year with the sharpest decline was identified using:
+
+df.loc[df["yoy_change"].idxmin()]
+
+
+This selects the year with the most negative year-over-year change in employment.
+
+4. Defining Recovery
+
+Pre-COVID benchmark: Employment rate in 2019
+
+Recovery is defined as the first year after 2020 in which employment returns to or exceeds the 2019 level.
+
+pre_covid = df[df["year"] == 2019]["employment_rate"].values[0]
+post_2020 = df[df["year"] > 2020]
+recovery_year = post_2020[post_2020["employment_rate"] >= pre_covid]["year"].min()
+
+Key Findings
+
+The largest decline in female employment occurred in 2020, coinciding with the COVID-19 pandemic.
+
+Employment began recovering after 2020, but the pace of recovery was gradual rather than immediate.
+
+The analysis shows that returning to pre-pandemic employment levels took multiple years, indicating persistent labour market effects rather than a short-term shock.
+
+Women aged 25–54 experienced a slower recovery compared to pre-crisis growth trends.
+
+Why This Project Matters
+
+Understanding employment recovery patterns is crucial for:
+
+Designing effective labour market and family policies
+
+Evaluating long-term economic impacts of crises
+
+Identifying groups that may need targeted support
+
+This project demonstrates how data analysis can be used to turn raw labour statistics into policy-relevant insights.
+
+Tools & Skills Used
+
+Python
+
+pandas
+
+matplotlib
+
+Time-series analysis
+
+Data cleaning and filtering
+
+Analytical storytelling
+
+Possible Extensions
+
+Compare female vs male employment recovery
+
+Analyze other age groups
+
+Extend analysis to additional EU countries
+
+Study part-time vs full-time employment trends

@@ -1,0 +1,7 @@
+Project Objective:
+Analyze how career breaks affect long-term income recovery and employment patterns for women using aggregated public data.
+
+Geography: Germany
+Population: Women aged 25–54
+Approach: Age-cohort and time-based analysis using public statistics
+Tools: Python (Pandas, Matplotlib), SQL (optional)

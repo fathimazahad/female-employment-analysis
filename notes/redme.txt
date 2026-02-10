@@ -1,0 +1,53 @@
+Section: Methodology — Measuring Year-over-Year Changes
+📊 Employment Rate Change Calculation
+
+To analyse shocks and recovery patterns in female employment, I calculated year-over-year changes in the employment rate for women aged 25–54 in Germany.
+
+The employment rate is already expressed as a percentage, so I measured changes using absolute percentage-point differences rather than relative percentage changes.
+
+In Python, this was implemented using:
+
+df["yoy_change"] = df["employment_rate"].diff()
+
+
+This calculates the difference between each year’s employment rate and the previous year’s value.
+
+🔍 Why Percentage-Point Changes?
+
+Using percentage-point changes ensures that results remain intuitive and interpretable:
+
+A decline from 80.3% to 79.3% is reported as a −1.0 percentage-point change
+
+This directly reflects the magnitude of the labour market shock
+
+It avoids overstating fluctuations that can occur with relative percentage changes
+
+This approach is standard in labour market and policy analysis, where clarity and comparability across time are essential.
+
+🧠 Analytical Insight Enabled by This Step
+
+By computing year-over-year percentage-point changes, the analysis was able to:
+
+Identify the largest structural shock in the time series (2020, COVID-19)
+
+Quantify the severity of employment declines
+
+Assess the speed of recovery relative to pre-crisis employment levels
+
+✅ Optional Short Version (If You Want a Tighter README)
+
+If you prefer a more concise README, use this instead:
+
+Year-over-year changes in employment were calculated using absolute percentage-point differences. Since employment rates are already expressed as percentages, percentage-point changes provide clearer and more interpretable insights than relative percentage changes. This method allowed the identification of major labour market shocks and recovery dynamics over time.
+
+💡 Tip for Portfolio Presentation
+
+This section signals that you:
+
+understand measurement choices
+
+can justify methodological decisions
+
+think beyond “just plotting data”
+
+That’s a big plus, especially for data analyst roles in Germany.

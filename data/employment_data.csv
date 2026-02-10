@@ -1,0 +1,13 @@
+DATAFLOW,LAST UPDATE,freq,indic_em,sex,age,unit,geo,TIME_PERIOD,OBS_VALUE,OBS_FLAG,CONF_STATUS
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2013,76.3,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2014,76.7,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2015,77.0,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2016,77.6,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2017,78.3,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2018,79.0,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2019,79.7,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2020,78.3,b,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2021,79.6,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2022,80.8,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2023,81.1,,
+ESTAT:LFSI_EMP_A(1.0),08/01/26 23:00:00,Annual,Total employment (resident population concept - LFS),Total,From 20 to 64 years,Percentage of total population,Germany,2024,81.3,,

@@ -1,0 +1,23 @@
+Primary Question:
+How do career breaks influence long-term income recovery and employment patterns for women in Germany?
+
+Supporting Questions:
+
+How does female employment change across age groups between 25 and 54?
+
+How does the share of part-time vs full-time work evolve across these age groups?
+
+How does median income for women change before, during, and after typical career-break ages?
+
+Does income growth recover to pre-break levels, or does a long-term gap remain?
+
+
+Key Assumptions:
+
+Career breaks commonly occur between ages 28–38
+
+Parenthood is a major driver of career interruptions
+
+Aggregated age-group data can be used to infer long-term trends
+
+Income recovery is assessed via age-cohort progression, not individual tracking
